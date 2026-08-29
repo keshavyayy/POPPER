@@ -1,0 +1,10 @@
+{
+  "description": "This web application simplifies project management by providing tools for task tracking, team collaboration, and progress monitoring, ideal for teams seeking efficiency.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

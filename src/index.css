@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+
+:root { --ink:#1c1917; --paper:#f7f2e8; --panel:#fffdf7; --muted:#514a42; --red:#c0392b; --green:#1e8449; --gold:#8b641e; --line:#b9aa91; --focus:#8c2b20; }
+@theme { --font-sans: "Inter", sans-serif; --font-serif: "Pixelify Sans", sans-serif; --font-mono: "Inter", sans-serif; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: "Inter", sans-serif; }
+button, input, select, textarea { font: inherit; }
+button, input, select, textarea { min-height: 48px; }
+button { cursor: pointer; }
+button:disabled, input:disabled, select:disabled, textarea:disabled { cursor: not-allowed; opacity: .65; }
+:where(button, input, select, textarea, a):focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
+::selection { background: var(--gold); color: var(--ink); }
+.input { width: 100%; border: 1px solid var(--line); border-radius: .75rem; background: var(--panel); padding: 12px 16px; color: var(--ink); outline: none; }
+.input:focus { border-color: var(--red); box-shadow: 0 0 0 3px color-mix(in srgb, var(--red), transparent 80%); }
+.babu-hero { display: none; }
+.babu .babu-hero { display: block; }
+.board-texture { background-color: #d9c69d; background-image: linear-gradient(25deg, rgba(93, 72, 47, .07) 1px, transparent 1px), linear-gradient(115deg, rgba(255,255,255,.25) 1px, transparent 1px); background-size: 14px 14px, 19px 19px; }
+.string { position: absolute; z-index: 2; height: 2px; transform-origin: left center; background: #a53e28; box-shadow: 0 1px 1px rgba(60, 20, 12, .35); }
+
+html,
+body,
+#root {
+  height: 100%;
+}
